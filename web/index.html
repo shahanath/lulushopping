@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lulu Grocery Tracker</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">🛒 Lulu Grocery Tracker</h1>
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Search products…" autocomplete="off" />
+        <button id="clearSearch" class="btn-icon" aria-label="Clear search">✕</button>
+      </div>
+      <span class="meta" id="resultMeta">Loading…</span>
+    </div>
+    <nav class="category-pills" id="categoryPills"></nav>
+  </header>
+
+  <main class="container" id="app">
+    <!-- Content injected by JS -->
+  </main>
+
+  <footer class="site-footer">
+    <small>Last updated: 2026-06-20 · Built from 11 invoices (Feb–Jun 2026)</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

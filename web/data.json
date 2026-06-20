@@ -1,0 +1,1306 @@
+{
+  "frequent": [
+    {
+      "name": "Banana Yellow Nendran India",
+      "timesBought": 7,
+      "priceRange": "3.20\u201313.80",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=banana+nendran",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/42564-ea/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Onion Bag Appx 2kg",
+      "timesBought": 5,
+      "priceRange": "2.95\u20139.50",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=onion+bag",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/468469-ea/",
+      "category": "Vegetables"
+    },
+    {
+      "name": "Onion India",
+      "timesBought": 5,
+      "priceRange": "1.80\u20135.30",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=onion",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/468469-ea/",
+      "category": "Vegetables"
+    },
+    {
+      "name": "Small Onion India",
+      "timesBought": 5,
+      "priceRange": "5.70\u201316.15",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=small+onion",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40381-ea/",
+      "category": "Vegetables"
+    },
+    {
+      "name": "Strawberry (Driscolls / pkt)",
+      "timesBought": 5,
+      "priceRange": "3.95\u201319.95",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=strawberry",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/strawberry-egypt-250-g/p/377439",
+      "category": "Fruits"
+    },
+    {
+      "name": "Apple Royal Gala",
+      "timesBought": 4,
+      "priceRange": "9.20\u201317.50",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=apple+royal+gala",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/19173-ea/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Blueberry (Driscolls / India Pkt)",
+      "timesBought": 4,
+      "priceRange": "7.95\u20138.95",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=blueberry",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/blueberry-125-g/p/261035/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Prawns (Fresh / Farmed)",
+      "timesBought": 4,
+      "priceRange": "17.30\u201346.00",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=prawns",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/fresh-farmed-prawns-large-not-cleaned-500-g/p/1401115-ync/",
+      "category": "Seafood"
+    },
+    {
+      "name": "Banana Ecuador / Chiquita",
+      "timesBought": 3,
+      "priceRange": "3.00\u20134.70",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=banana",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/380260-ea/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Banana Rasakadali India",
+      "timesBought": 3,
+      "priceRange": "5.75\u20138.45",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=banana+rasakadali",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/386254-ea/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Coconut Shredded Apprx 350gm",
+      "timesBought": 3,
+      "priceRange": "5.65\u20135.75",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=coconut+shredded",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/coconut-shredded-india-350-g/p/1008765/",
+      "category": "Bakery, Ready-to-Eat & Snacks"
+    },
+    {
+      "name": "Crab Female",
+      "timesBought": 3,
+      "priceRange": "9.80\u201324.65",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=crab",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40036-ea/",
+      "category": "Seafood"
+    },
+    {
+      "name": "Dragon Fruit Vietnam",
+      "timesBought": 3,
+      "priceRange": "9.95\u201315.00",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=dragon+fruit",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/dragon-fruit-vietnam-1-kg/p/1450928-ea/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Garlic White China",
+      "timesBought": 3,
+      "priceRange": "4.60\u20136.60",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=garlic",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-fresh-and-best-garlic-peeled-200-g/p/893370",
+      "category": "Vegetables"
+    },
+    {
+      "name": "Ginger China",
+      "timesBought": 3,
+      "priceRange": "3.35\u20134.60",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=ginger",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/363130-ea/",
+      "category": "Vegetables"
+    },
+    {
+      "name": "Green Chilli India",
+      "timesBought": 3,
+      "priceRange": "2.00\u20132.10",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=green+chilli",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/373185-ea/",
+      "category": "Vegetables"
+    },
+    {
+      "name": "HD Supermarket Bag",
+      "timesBought": 3,
+      "priceRange": "0.50",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=supermarket+bag",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/2200011607030",
+      "category": "Household & Cleaning"
+    },
+    {
+      "name": "Indian Mutton Cuts",
+      "timesBought": 3,
+      "priceRange": "24.15\u201325.35",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=indian+mutton+cuts",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/indian-mutton-hind-quarter-1kg/p/1047075-ea/",
+      "category": "Meat & Poultry"
+    },
+    {
+      "name": "Marai Breakfast Cream 100gm",
+      "timesBought": 3,
+      "priceRange": "3.45",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=marai+breakfast+cream",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/almarai-analogue-cream-value-pack-6-x-170-g/p/392335",
+      "category": "Dairy & Eggs"
+    },
+    {
+      "name": "Mushroom Oman Pkt",
+      "timesBought": 3,
+      "priceRange": "5.95\u20136.95",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=mushroom",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/mushroom-oman-1-pkt/p/1752475/",
+      "category": "Vegetables"
+    },
+    {
+      "name": "Pineapple India",
+      "timesBought": 3,
+      "priceRange": "12.30\u201316.65",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=pineapple",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18678-ea/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Pomegranate India",
+      "timesBought": 3,
+      "priceRange": "10.10\u201321.65",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=pomegranate",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/377341-ea/",
+      "category": "Fruits"
+    },
+    {
+      "name": "Priyoor Mango",
+      "timesBought": 3,
+      "priceRange": "17.60\u201325.45",
+      "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=priyoor+mango",
+      "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/384433-ea/",
+      "category": "Fruits"
+    }
+  ],
+  "categories": {
+    "Fruits": [
+      {
+        "name": "Banana Yellow Nendran India",
+        "timesBought": 7,
+        "priceRange": "3.20\u201313.80",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=banana+nendran",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/42564-ea/"
+      },
+      {
+        "name": "Strawberry (Driscolls / pkt)",
+        "timesBought": 5,
+        "priceRange": "3.95\u201319.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=strawberry",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/strawberry-egypt-250-g/p/377439"
+      },
+      {
+        "name": "Apple Royal Gala",
+        "timesBought": 4,
+        "priceRange": "9.20\u201317.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=apple+royal+gala",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/19173-ea/"
+      },
+      {
+        "name": "Blueberry (Driscolls / India Pkt)",
+        "timesBought": 4,
+        "priceRange": "7.95\u20138.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=blueberry",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/blueberry-125-g/p/261035/"
+      },
+      {
+        "name": "Banana Ecuador / Chiquita",
+        "timesBought": 3,
+        "priceRange": "3.00\u20134.70",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=banana",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/380260-ea/"
+      },
+      {
+        "name": "Banana Rasakadali India",
+        "timesBought": 3,
+        "priceRange": "5.75\u20138.45",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=banana+rasakadali",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/386254-ea/"
+      },
+      {
+        "name": "Dragon Fruit Vietnam",
+        "timesBought": 3,
+        "priceRange": "9.95\u201315.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=dragon+fruit",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/dragon-fruit-vietnam-1-kg/p/1450928-ea/"
+      },
+      {
+        "name": "Pineapple India",
+        "timesBought": 3,
+        "priceRange": "12.30\u201316.65",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=pineapple",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18678-ea/"
+      },
+      {
+        "name": "Pomegranate India",
+        "timesBought": 3,
+        "priceRange": "10.10\u201321.65",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=pomegranate",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/377341-ea/"
+      },
+      {
+        "name": "Priyoor Mango",
+        "timesBought": 3,
+        "priceRange": "17.60\u201325.45",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=priyoor+mango",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/384433-ea/"
+      },
+      {
+        "name": "Green Mango India",
+        "timesBought": 2,
+        "priceRange": "13.55\u201316.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=green+mango",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40421-ea/"
+      },
+      {
+        "name": "Lemon Turkey",
+        "timesBought": 2,
+        "priceRange": "10.40\u201311.30",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lemon",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lemon-big-net-bag-1-kg/p/736714"
+      },
+      {
+        "name": "Apple Baby Red S/Africa",
+        "timesBought": 1,
+        "priceRange": "11.55",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=apple+baby+red",
+        "productUrl": ""
+      },
+      {
+        "name": "Apple Red Iran",
+        "timesBought": 1,
+        "priceRange": "3.45",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=apple+red",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18737-ea/"
+      },
+      {
+        "name": "Apple Red Italy",
+        "timesBought": 1,
+        "priceRange": "16.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=apple+red+italy",
+        "productUrl": ""
+      },
+      {
+        "name": "Avocado Hass Mexico",
+        "timesBought": 1,
+        "priceRange": "17.35",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=avocado+hass",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/1113595-ea/"
+      },
+      {
+        "name": "Gooseberry Amla India",
+        "timesBought": 1,
+        "priceRange": "11.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=gooseberry+amla",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40569-ea/"
+      },
+      {
+        "name": "Grapes Red Crimson India Pkt",
+        "timesBought": 1,
+        "priceRange": "5.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=grapes+red+crimson",
+        "productUrl": ""
+      },
+      {
+        "name": "Grapes Red Globe S/Africa",
+        "timesBought": 1,
+        "priceRange": "18.80",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=grapes+red+globe",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/grapes-red-globe-1-pkt/p/822855/"
+      },
+      {
+        "name": "Grapes White Egypt",
+        "timesBought": 1,
+        "priceRange": "24.10",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=grapes+white",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18700-ea/"
+      },
+      {
+        "name": "Grapes White India Pkt",
+        "timesBought": 1,
+        "priceRange": "4.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=grapes+white",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18700-ea/"
+      },
+      {
+        "name": "Green Banana India",
+        "timesBought": 1,
+        "priceRange": "2.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=green+banana",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40256-ea/"
+      },
+      {
+        "name": "Himapasanth Mango",
+        "timesBought": 1,
+        "priceRange": "10.80",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=himapasanth+mango",
+        "productUrl": ""
+      },
+      {
+        "name": "Kiwi Greece",
+        "timesBought": 1,
+        "priceRange": "12.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=kiwi",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18956-ea/"
+      },
+      {
+        "name": "Mandarin Wogan China",
+        "timesBought": 1,
+        "priceRange": "8.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=mandarin",
+        "productUrl": ""
+      },
+      {
+        "name": "Mountain Banana",
+        "timesBought": 1,
+        "priceRange": "3.40",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=mountain+banana",
+        "productUrl": ""
+      },
+      {
+        "name": "Passion Fruit Pkt",
+        "timesBought": 1,
+        "priceRange": "6.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=passion+fruit",
+        "productUrl": ""
+      },
+      {
+        "name": "Pears Sampier",
+        "timesBought": 1,
+        "priceRange": "5.20",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=pears",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/pears-india-sabarjilli-1-kg/p/1731451-ea/"
+      },
+      {
+        "name": "Plums Angelino",
+        "timesBought": 1,
+        "priceRange": "3.70",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=plums",
+        "productUrl": ""
+      },
+      {
+        "name": "Sweet Melon Jordan",
+        "timesBought": 1,
+        "priceRange": "7.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=sweet+melon",
+        "productUrl": ""
+      },
+      {
+        "name": "Yellow Banana Offer",
+        "timesBought": 1,
+        "priceRange": "4.40",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=yellow+banana",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18621-ea/"
+      }
+    ],
+    "Vegetables": [
+      {
+        "name": "Onion Bag Appx 2kg",
+        "timesBought": 5,
+        "priceRange": "2.95\u20139.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=onion+bag",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/468469-ea/"
+      },
+      {
+        "name": "Onion India",
+        "timesBought": 5,
+        "priceRange": "1.80\u20135.30",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=onion",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/468469-ea/"
+      },
+      {
+        "name": "Small Onion India",
+        "timesBought": 5,
+        "priceRange": "5.70\u201316.15",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=small+onion",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40381-ea/"
+      },
+      {
+        "name": "Garlic White China",
+        "timesBought": 3,
+        "priceRange": "4.60\u20136.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=garlic",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-fresh-and-best-garlic-peeled-200-g/p/893370"
+      },
+      {
+        "name": "Ginger China",
+        "timesBought": 3,
+        "priceRange": "3.35\u20134.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=ginger",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/363130-ea/"
+      },
+      {
+        "name": "Green Chilli India",
+        "timesBought": 3,
+        "priceRange": "2.00\u20132.10",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=green+chilli",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/373185-ea/"
+      },
+      {
+        "name": "Mushroom Oman Pkt",
+        "timesBought": 3,
+        "priceRange": "5.95\u20136.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=mushroom",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/mushroom-oman-1-pkt/p/1752475/"
+      },
+      {
+        "name": "Ash Gourd",
+        "timesBought": 2,
+        "priceRange": "4.60\u20136.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=ash+gourd",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/687834-ea/"
+      },
+      {
+        "name": "Broad Chilly Sri Lanka",
+        "timesBought": 2,
+        "priceRange": "8.20\u201310.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=broad+chilly",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/broad-chilli-sri-lanka-250-g/p/1302783-ea/"
+      },
+      {
+        "name": "Capsicum Green",
+        "timesBought": 2,
+        "priceRange": "3.05\u20135.40",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=capsicum+green",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18558-ea/"
+      },
+      {
+        "name": "Carrot Australia",
+        "timesBought": 2,
+        "priceRange": "6.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=carrot",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/376676-ea/"
+      },
+      {
+        "name": "Coriander Leaves Bunch",
+        "timesBought": 2,
+        "priceRange": "2.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=coriander+leaves",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/coriander-leaves-1-bunch/p/952803"
+      },
+      {
+        "name": "Mint Leaves Bunch",
+        "timesBought": 2,
+        "priceRange": "1.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=mint+leaves",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/mint-leaves-1-bunch/p/952860/"
+      },
+      {
+        "name": "Okra",
+        "timesBought": 2,
+        "priceRange": "4.85\u20135.40",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=okra",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/386248-ea/"
+      },
+      {
+        "name": "Roma Tomato Local",
+        "timesBought": 2,
+        "priceRange": "4.85\u20136.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=roma+tomato",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/649526-ea/"
+      },
+      {
+        "name": "String Beans",
+        "timesBought": 2,
+        "priceRange": "3.60\u20135.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=string+beans",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18606-ea/"
+      },
+      {
+        "name": "Broccoli Oman",
+        "timesBought": 1,
+        "priceRange": "4.55",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=broccoli",
+        "productUrl": ""
+      },
+      {
+        "name": "Cauliflower",
+        "timesBought": 1,
+        "priceRange": "4.65",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=cauliflower",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/18580-ea/"
+      },
+      {
+        "name": "Chopped Lollo Bionda",
+        "timesBought": 1,
+        "priceRange": "6.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lollo+bionda",
+        "productUrl": ""
+      },
+      {
+        "name": "Cucumber",
+        "timesBought": 1,
+        "priceRange": "3.70",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=cucumber",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/cucumber-1-kg/p/1792627/"
+      },
+      {
+        "name": "Curry Leaves Srilanka",
+        "timesBought": 1,
+        "priceRange": "2.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=curry+leaves",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/curry-leaves-1-pkt/p/1803149"
+      },
+      {
+        "name": "Drumstick India",
+        "timesBought": 1,
+        "priceRange": "2.85",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=drumstick",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40440-ea/"
+      },
+      {
+        "name": "Fresh Turmeric",
+        "timesBought": 1,
+        "priceRange": "1.85",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=fresh+turmeric",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40572-ea/"
+      },
+      {
+        "name": "Mixed Vegetables Pkt",
+        "timesBought": 1,
+        "priceRange": "10.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=mixed+vegetables",
+        "productUrl": ""
+      },
+      {
+        "name": "Potato Egypt",
+        "timesBought": 1,
+        "priceRange": "4.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=potato",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/potato-egypt-1-kg/p/1183567-ea/"
+      },
+      {
+        "name": "Potato UAE Bag Appx 2.5kg",
+        "timesBought": 1,
+        "priceRange": "6.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=potato+uae",
+        "productUrl": ""
+      },
+      {
+        "name": "String Beans Bangladesh",
+        "timesBought": 1,
+        "priceRange": "16.70",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=string+beans",
+        "productUrl": ""
+      },
+      {
+        "name": "Sweet Corn Big",
+        "timesBought": 1,
+        "priceRange": "6.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=sweet+corn",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/fresh-sweet-corn-big-1kg/p/649525-ea/"
+      },
+      {
+        "name": "Tapioca Srilanka",
+        "timesBought": 1,
+        "priceRange": "6.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=tapioca",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/42572-ea/"
+      },
+      {
+        "name": "Tindly India",
+        "timesBought": 1,
+        "priceRange": "4.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=tindly",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40443-ea/"
+      },
+      {
+        "name": "Tomato Thermo Appx 1.5kg",
+        "timesBought": 1,
+        "priceRange": "11.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=tomato",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/649526-ea/"
+      }
+    ],
+    "Meat & Poultry": [
+      {
+        "name": "Indian Mutton Cuts",
+        "timesBought": 3,
+        "priceRange": "24.15\u201325.35",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=indian+mutton+cuts",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/indian-mutton-hind-quarter-1kg/p/1047075-ea/"
+      },
+      {
+        "name": "AlBalad Fresh Chicken 1000g",
+        "timesBought": 2,
+        "priceRange": "17.90\u201319.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=albalad+fresh+chicken",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-balad-fresh-whole-chicken-1-1-kg/p/1785228/"
+      },
+      {
+        "name": "Al Ajban Fresh Chicken 900g",
+        "timesBought": 1,
+        "priceRange": "18.45",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=al+ajban+chicken",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-ajban-fresh-whole-chicken-900-g/p/905359/"
+      },
+      {
+        "name": "Alyoum Chkn Prem.AA 2x800g P/O",
+        "timesBought": 1,
+        "priceRange": "39.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=alyoum+chicken",
+        "productUrl": ""
+      },
+      {
+        "name": "Asaffa Chilled Chicken Bag 1000g",
+        "timesBought": 1,
+        "priceRange": "16.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=asaffa+chicken",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/asaffa-fresh-whole-chicken-1-kg/p/330277/"
+      },
+      {
+        "name": "Doux Chicken Twin Pack 1.1kg",
+        "timesBought": 1,
+        "priceRange": "21.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=doux+chicken",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/doux-frozen-griller-chicken-2-11-kg/p/208745/"
+      },
+      {
+        "name": "Frangosul Chicken 900gm",
+        "timesBought": 1,
+        "priceRange": "11.70",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=frangosul+chicken",
+        "productUrl": ""
+      },
+      {
+        "name": "Garden Fresh Chicken Whole 900g",
+        "timesBought": 1,
+        "priceRange": "17.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=garden+fresh+chicken",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/garden-fresh-whole-chicken-1-kg/p/1640994/"
+      },
+      {
+        "name": "Indian Buffalo Cubes Stew",
+        "timesBought": 1,
+        "priceRange": "27.35",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=buffalo+cubes",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40659-ea/"
+      },
+      {
+        "name": "Indian Mutton Forequarter",
+        "timesBought": 1,
+        "priceRange": "73.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=indian+mutton+forequarter",
+        "productUrl": ""
+      },
+      {
+        "name": "Indian Mutton Rib Chops",
+        "timesBought": 1,
+        "priceRange": "28.35",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=indian+mutton+rib+chops",
+        "productUrl": ""
+      },
+      {
+        "name": "Lulu Marinated Chicken Breast 450g",
+        "timesBought": 1,
+        "priceRange": "10.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+marinated+chicken",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-marinated-tender-fresh-chicken-cubes-450-g/p/1820746"
+      }
+    ],
+    "Seafood": [
+      {
+        "name": "Prawns (Fresh / Farmed)",
+        "timesBought": 4,
+        "priceRange": "17.30\u201346.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=prawns",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/fresh-farmed-prawns-large-not-cleaned-500-g/p/1401115-ync/"
+      },
+      {
+        "name": "Crab Female",
+        "timesBought": 3,
+        "priceRange": "9.80\u201324.65",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=crab",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/40036-ea/"
+      },
+      {
+        "name": "Fresh Squid Whole",
+        "timesBought": 2,
+        "priceRange": "18.30\u201322.35",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=fresh+squid",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/fresh-squid-whole-not-cleaned-500-g/p/1583012-ync/"
+      },
+      {
+        "name": "Falcon Dried Prawns 50g",
+        "timesBought": 1,
+        "priceRange": "2.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=dried+prawns",
+        "productUrl": ""
+      },
+      {
+        "name": "Mackerel Small",
+        "timesBought": 1,
+        "priceRange": "12.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=mackerel",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/35573-ea/"
+      },
+      {
+        "name": "Sultan Ibrahim Sara",
+        "timesBought": 1,
+        "priceRange": "14.65",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=sultan+ibrahim",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/100989-ea/"
+      }
+    ],
+    "Dairy & Eggs": [
+      {
+        "name": "Marai Breakfast Cream 100gm",
+        "timesBought": 3,
+        "priceRange": "3.45",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=marai+breakfast+cream",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/almarai-analogue-cream-value-pack-6-x-170-g/p/392335"
+      },
+      {
+        "name": "Al Ain Low Fat Milk 2lt",
+        "timesBought": 2,
+        "priceRange": "13.15",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=al+ain+low+fat+milk",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-ain-low-fat-milk-2-litre/p/7567/"
+      },
+      {
+        "name": "Al Ain White Eggs Med. 30s",
+        "timesBought": 1,
+        "priceRange": "23.20",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=al+ain+eggs",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-ain-farms-white-eggs-large-30-pcs/p/99485/"
+      },
+      {
+        "name": "AlBalad PK White Egg Lrg 30s",
+        "timesBought": 1,
+        "priceRange": "19.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=albalad+eggs",
+        "productUrl": ""
+      },
+      {
+        "name": "Balade Premium Greek Yogurt LF 450g",
+        "timesBought": 1,
+        "priceRange": "14.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=balade+greek+yogurt",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/balade-farms-natural-greek-yogurt-180-g/p/1262897/"
+      },
+      {
+        "name": "Entaj Premium White Egg 30s",
+        "timesBought": 1,
+        "priceRange": "21.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=entaj+eggs",
+        "productUrl": ""
+      },
+      {
+        "name": "Gures Quail Eggs 12s",
+        "timesBought": 1,
+        "priceRange": "6.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=quail+eggs",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/gures-quail-eggs-12-pcs/p/1557039/"
+      },
+      {
+        "name": "Marai Low Fat Fresh Milk 1lt",
+        "timesBought": 1,
+        "priceRange": "6.65",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=marai+low+fat+milk",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/almarai-fresh-milk-low-fat-1-litre/p/7782/"
+      },
+      {
+        "name": "Marmum Frsh Cream FullFat 100g",
+        "timesBought": 1,
+        "priceRange": "3.55",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=marmum+cream",
+        "productUrl": ""
+      },
+      {
+        "name": "Marmum Yoghurt 1kg",
+        "timesBought": 1,
+        "priceRange": "5.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=marmum+yoghurt",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/marmum-full-fat-fresh-yoghurt-1-kg/p/45036/"
+      },
+      {
+        "name": "Nestle Sweet Condensed Milk F/C 370g",
+        "timesBought": 1,
+        "priceRange": "8.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=nestle+condensed+milk",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/nestle-full-cream-sweetened-condensed-milk-370-g/p/2015030/"
+      },
+      {
+        "name": "Rawabi Low Fat Milk 2lt",
+        "timesBought": 1,
+        "priceRange": "12.10",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=rawabi+low+fat+milk",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-rawabi-fresh-milk-low-fat-2litre/p/7572/"
+      },
+      {
+        "name": "Rawabi Yoghurt F/C 400gm",
+        "timesBought": 1,
+        "priceRange": "3.15",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=rawabi+yoghurt",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-rawabi-full-cream-fresh-yoghurt-400-g/p/234662/"
+      }
+    ],
+    "Grains, Rice & Staples": [
+      {
+        "name": "Eastern Moong Whole 500g / 1kg",
+        "timesBought": 2,
+        "priceRange": "8.95\u201316.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+moong+whole",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/bayara-moong-dal-400-g/p/1697424/"
+      },
+      {
+        "name": "24Mantra Org. Urad White Whole 500g",
+        "timesBought": 1,
+        "priceRange": "9.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=24+mantra+urad",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/24-mantra-organic-whole-urad-white-500-g/p/1333125/"
+      },
+      {
+        "name": "Aashirv.Whole Wheat Atta 1kg",
+        "timesBought": 1,
+        "priceRange": "6.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=aashirvaad+atta",
+        "productUrl": ""
+      },
+      {
+        "name": "Al Baker Plain Flour No:1 1kg",
+        "timesBought": 1,
+        "priceRange": "5.65",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=al+baker+plain+flour",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-baker-all-purpose-flour-no-1-2-kg/p/3505/"
+      },
+      {
+        "name": "Baker Chakki Fresh Atta 1kg",
+        "timesBought": 1,
+        "priceRange": "5.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=baker+chakki+atta",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/al-baker-chakki-fresh-atta-1-kg/p/3211/"
+      },
+      {
+        "name": "Double Horse Jaya Rice 5kg",
+        "timesBought": 1,
+        "priceRange": "18.45",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=double+horse+jaya+rice",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/double-horse-vadi-matta-long-grain-rice-5-kg/p/95277/"
+      },
+      {
+        "name": "Eastern Chana Dal 500g",
+        "timesBought": 1,
+        "priceRange": "5.85",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+chana+dal",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/bayara-chana-dal-400-g/p/1697421/"
+      },
+      {
+        "name": "Lulu Basmathi 2kg",
+        "timesBought": 1,
+        "priceRange": "10.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+basmathi",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-classic-basmati-rice-xxxl-5-kg/p/1995943"
+      },
+      {
+        "name": "Lulu Delite White Sugar 1kg",
+        "timesBought": 1,
+        "priceRange": "4.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+white+sugar",
+        "productUrl": ""
+      },
+      {
+        "name": "Lulu Gram Flour 800g",
+        "timesBought": 1,
+        "priceRange": "7.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+gram+flour",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-gram-flour-besan-powder-800-g/p/2261686/"
+      },
+      {
+        "name": "Lulu Matta Rice S/Grain 5kg",
+        "timesBought": 1,
+        "priceRange": "17.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+matta+rice",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-matta-rice-long-grain-5-kg/p/395441/"
+      },
+      {
+        "name": "Lulu Roasted Rava 1kg",
+        "timesBought": 1,
+        "priceRange": "6.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+roasted+rava",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-roasted-rava-1-kg/p/910615/"
+      },
+      {
+        "name": "Lulu White Rice 2kg",
+        "timesBought": 1,
+        "priceRange": "8.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+white+rice",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-white-rice-2-kg/p/31609/"
+      },
+      {
+        "name": "Masoor Dal 400gm",
+        "timesBought": 1,
+        "priceRange": "3.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=masoor+dal",
+        "productUrl": ""
+      },
+      {
+        "name": "Monopoly Rolld Oats WhlGrn900g",
+        "timesBought": 1,
+        "priceRange": "10.25",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=monopoly+oats",
+        "productUrl": ""
+      },
+      {
+        "name": "N/L Org. Chana Whole 500g",
+        "timesBought": 1,
+        "priceRange": "7.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=organic+chana+whole",
+        "productUrl": ""
+      },
+      {
+        "name": "N/L Org. Roasted Chana Dal 500g",
+        "timesBought": 1,
+        "priceRange": "7.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=roasted+chana+dal",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/noor-gazal-roasted-black-chana-500-g/p/1253242/"
+      },
+      {
+        "name": "Nirapara Jeerakasala Rice 2kg",
+        "timesBought": 1,
+        "priceRange": "25.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=nirapara+jeerakasala+rice",
+        "productUrl": ""
+      },
+      {
+        "name": "Pure Granulated Sugar 2kg",
+        "timesBought": 1,
+        "priceRange": "7.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=granulated+sugar",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-granulated-sugar-2-kg/p/31595/"
+      },
+      {
+        "name": "Soya Bean Wadi 200gm",
+        "timesBought": 1,
+        "priceRange": "2.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=soya+bean+wadi",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-soya-bean-wadi-200-g/p/67392/"
+      },
+      {
+        "name": "Toor Dal 400gm",
+        "timesBought": 1,
+        "priceRange": "5.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=toor+dal",
+        "productUrl": ""
+      }
+    ],
+    "Spices & Condiments": [
+      {
+        "name": "Maggi Chicken Stock",
+        "timesBought": 2,
+        "priceRange": "1.10\u201319.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=maggi+chicken+stock",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/maggi-chicken-stock-24-18-g/p/2015414-ch1/"
+      },
+      {
+        "name": "Bayara Mustard Seeds 200gm",
+        "timesBought": 1,
+        "priceRange": "5.70",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=bayara+mustard+seeds",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/bayara-mustard-seeds-200-g/p/11571/"
+      },
+      {
+        "name": "Curry Leaves Pkt",
+        "timesBought": 1,
+        "priceRange": "2.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=curry+leaves",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/curry-leaves-1-pkt/p/1803149"
+      },
+      {
+        "name": "Eastern Ast. Spices Btl 180g 3s",
+        "timesBought": 1,
+        "priceRange": "11.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+spices",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/eastern-chilli-powder-200-g-coriander-powder-200-g-turmeric-powder-200/p/501736/"
+      },
+      {
+        "name": "Eastern Black Pepper Whole 200g",
+        "timesBought": 1,
+        "priceRange": "15.85",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+black+pepper",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/eastern-black-pepper-powder-100-g/p/26144/"
+      },
+      {
+        "name": "Eastern Chilly Powder 380g",
+        "timesBought": 1,
+        "priceRange": "12.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+chilly+powder",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/eastern-chilly-powder-750-g/p/1038835/"
+      },
+      {
+        "name": "Eastern Coriander Powder 380g",
+        "timesBought": 1,
+        "priceRange": "10.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+coriander+powder",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/eastern-coriander-powder-200-g/p/22650/"
+      },
+      {
+        "name": "Eastern Kashmir Chilly Powder 320g",
+        "timesBought": 1,
+        "priceRange": "16.35",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+kashmir+chilly",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/eastern-kashmiri-chilli-powder-320-g/p/1854102"
+      },
+      {
+        "name": "Eastern Turmeric Powder 380g",
+        "timesBought": 1,
+        "priceRange": "12.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=eastern+turmeric+powder",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/eastern-turmeric-powder-1-kg/p/611500"
+      },
+      {
+        "name": "Faani Tamarind Seedless 500g",
+        "timesBought": 1,
+        "priceRange": "8.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=faani+tamarind",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/fair-tamarind-seedless-500-g/p/1065604/"
+      },
+      {
+        "name": "Heinz Tomato Ketchup 907g",
+        "timesBought": 1,
+        "priceRange": "23.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=heinz+tomato+ketchup",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/heinz-tomato-ketchup-top-down-squeezy-bottle-910-g/p/315216/"
+      }
+    ],
+    "Cooking Oils & Ghee": [
+      {
+        "name": "Nambisan Pure Ghee 500ml",
+        "timesBought": 2,
+        "priceRange": "19.95\u201325.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=nambisan+pure+ghee",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/nambisans-pure-ghee-1-litre/p/1191418/"
+      },
+      {
+        "name": "Coco Organic Coconut Oil 2lt",
+        "timesBought": 1,
+        "priceRange": "38.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=coco+organic+coconut+oil",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/klf-coconad-pure-coconut-oil-1-litre/p/217483/"
+      }
+    ],
+    "Bakery, Ready-to-Eat & Snacks": [
+      {
+        "name": "Coconut Shredded Apprx 350gm",
+        "timesBought": 3,
+        "priceRange": "5.65\u20135.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=coconut+shredded",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/coconut-shredded-india-350-g/p/1008765/"
+      },
+      {
+        "name": "Ajmi SteamMade Puttu Podi 1kg",
+        "timesBought": 2,
+        "priceRange": "5.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=ajmi+puttu+podi",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/ajmi-steam-made-puttu-podi-1-kg/p/1733317/"
+      },
+      {
+        "name": "Bounty Chocolate Bar 50g",
+        "timesBought": 2,
+        "priceRange": "3.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=bounty+chocolate",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/bounty-milk-chocolate-bars-value-pack-5-x-50-g/p/2530799/"
+      },
+      {
+        "name": "MB Arabic B/Cocktail Small 12s",
+        "timesBought": 2,
+        "priceRange": "3.80",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=arabic+bread+cocktail",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/modern-bakery-bread-flat-arabic-cocktail-thick-small-12-pcs/p/598051/"
+      },
+      {
+        "name": "Arogya Chapatti 6s",
+        "timesBought": 1,
+        "priceRange": "2.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=arogya+chapatti",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/arogya-heat-eat-chapatti-6-pcs/p/1178727/"
+      },
+      {
+        "name": "Chings Hakka Noodles Veg. 560g",
+        "timesBought": 1,
+        "priceRange": "12.35",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=chings+hakka+noodles",
+        "productUrl": ""
+      },
+      {
+        "name": "Double Horse Palappam 500gm",
+        "timesBought": 1,
+        "priceRange": "2.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=double+horse+palappam",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/double-horse-palappam-mix-500-g/p/294118/"
+      },
+      {
+        "name": "ID Idly/Dosa Batter 1kg",
+        "timesBought": 1,
+        "priceRange": "5.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=id+idly+dosa+batter",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/id-natural-idly-dosa-batter-1-kg/p/1683128/"
+      },
+      {
+        "name": "ID Ragi Idly&Dosa Batter 600g",
+        "timesBought": 1,
+        "priceRange": "5.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=id+ragi+batter",
+        "productUrl": ""
+      },
+      {
+        "name": "Lulu Appam Wet Mix 1kg",
+        "timesBought": 1,
+        "priceRange": "5.75",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+appam+mix",
+        "productUrl": ""
+      },
+      {
+        "name": "Lulu Tortilla Wraps 8s 448g",
+        "timesBought": 1,
+        "priceRange": "8.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+tortilla+wraps",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-tortilla-8-pcs/p/1204786/"
+      },
+      {
+        "name": "Lusine Milk Bread Sliced 275g",
+        "timesBought": 1,
+        "priceRange": "3.60",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lusine+milk+bread",
+        "productUrl": ""
+      },
+      {
+        "name": "MB Hamburger Bun Plain/Sesame",
+        "timesBought": 1,
+        "priceRange": "4.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=hamburger+bun",
+        "productUrl": ""
+      },
+      {
+        "name": "Nellara Appam Batter 1kg",
+        "timesBought": 1,
+        "priceRange": "6.85",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=nellara+appam+batter",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/nellara-appam-batter-1-kg/p/1747030/"
+      },
+      {
+        "name": "Nellara Idiyappam Heat&Eat 10s",
+        "timesBought": 1,
+        "priceRange": "6.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=nellara+idiyappam",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/nellara-heat-eat-idiyappam-650-g/p/1747165/"
+      },
+      {
+        "name": "Nellara Rice Pathiri 10s",
+        "timesBought": 1,
+        "priceRange": "4.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=nellara+rice+pathiri",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/nellara-rice-pathiri-10pcs/p/1806069"
+      },
+      {
+        "name": "Sambar Mix Appx 500g",
+        "timesBought": 1,
+        "priceRange": "8.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=sambar+mix",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-fresh-best-sambar-mix-500-g/p/892514/"
+      },
+      {
+        "name": "Saravana Appam Batter 1kg",
+        "timesBought": 1,
+        "priceRange": "5.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=saravana+appam+batter",
+        "productUrl": ""
+      }
+    ],
+    "Beverages": [
+      {
+        "name": "7Up Lemon Mint Mojito PET 1.5L",
+        "timesBought": 1,
+        "priceRange": "3.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=7up+lemon+mint",
+        "productUrl": ""
+      },
+      {
+        "name": "Poc.BublTea Mtcha&T.Pearl 490m",
+        "timesBought": 1,
+        "priceRange": "16.55",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=poc+bubble+tea",
+        "productUrl": ""
+      },
+      {
+        "name": "Rawabi Kiwi Lime Juice 350ml",
+        "timesBought": 1,
+        "priceRange": "3.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=rawabi+kiwi+lime",
+        "productUrl": ""
+      },
+      {
+        "name": "Voss Still Water 800ml",
+        "timesBought": 1,
+        "priceRange": "10.10",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=voss+water",
+        "productUrl": ""
+      }
+    ],
+    "Household & Cleaning": [
+      {
+        "name": "HD Supermarket Bag",
+        "timesBought": 3,
+        "priceRange": "0.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=supermarket+bag",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/p/2200011607030"
+      },
+      {
+        "name": "H/M Aluminium Foil 37.5sqft 3s",
+        "timesBought": 1,
+        "priceRange": "13.50",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=aluminium+foil",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/home-mate-aluminium-foil-37-5-sq-ft-1-pc/p/2205776/"
+      },
+      {
+        "name": "LD Melamine Tray T330 40x24cm",
+        "timesBought": 1,
+        "priceRange": "10.00",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=melamine+tray",
+        "productUrl": ""
+      },
+      {
+        "name": "Lulu Facial Tissue 2ply 130s 4+2",
+        "timesBought": 1,
+        "priceRange": "8.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+facial+tissue",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-wisepicks-facial-tissue-2-ply-6-130-sheets/p/2145811/"
+      },
+      {
+        "name": "Lulu Garbage Roll White 54x60 4x30s",
+        "timesBought": 1,
+        "priceRange": "18.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=lulu+garbage+roll",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/lulu-white-garbage-bags-5-gallons-46cm-x-52cm-3-x-30pcs/p/1280940/"
+      },
+      {
+        "name": "Tide PwrGel Clean&Fresh 2x1.8L",
+        "timesBought": 1,
+        "priceRange": "36.90",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=tide+power+gel",
+        "productUrl": "https://gcc.luluhypermarket.com/en-ae/tide-automatic-power-gel-morning-fresh-scent-laundry-detergent-1-8-litres/p/1130606/"
+      },
+      {
+        "name": "Zen ShwrCrm GrnTea&Aloevra 1lt",
+        "timesBought": 1,
+        "priceRange": "9.95",
+        "searchUrl": "https://gcc.luluhypermarket.com/en-ae/list/?search_text=zen+shower+cream",
+        "productUrl": ""
+      }
+    ]
+  },
+  "totalProducts": 156,
+  "lastUpdated": "2026-06-20"
+}
